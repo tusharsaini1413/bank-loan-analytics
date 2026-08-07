@@ -1,0 +1,27 @@
+DROP TABLE IF EXISTS loans;
+CREATE TABLE loans (
+    id                    INTEGER,
+    address_state         VARCHAR(5),
+    application_type      VARCHAR(20),
+    emp_length            VARCHAR(20),
+    emp_title             VARCHAR(150),
+    grade                 VARCHAR(2),
+    home_ownership        VARCHAR(20),
+    issue_date            DATE,
+    last_credit_pull_date DATE,
+    last_payment_date     DATE,
+    loan_status           VARCHAR(30),
+    next_payment_date     DATE,
+    member_id             BIGINT,
+    purpose               VARCHAR(50),
+    sub_grade             VARCHAR(4),
+    term                  VARCHAR(20),
+    verification_status   VARCHAR(30),
+    annual_income         NUMERIC(14,2),
+    dti                   NUMERIC(8,4),
+    installment           NUMERIC(12,2),
+    int_rate              NUMERIC(8,6),
+    loan_amount           NUMERIC(12,2),
+    total_acc             INTEGER,
+    total_payment         NUMERIC(14,2)
+);
